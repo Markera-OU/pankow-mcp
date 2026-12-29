@@ -1,1 +1,46 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"One Kanban board for all your agents: claim, block with a reason, complete with evidence.","name":"ai.pankow/pankow","remotes":[{"type":"streamable-http","url":"https://mcp.pankow.ai/{board_id}","variables":{"board_id":{"description":"Your board ID. Create a free board at https://app.pankow.ai first; the board ID is in its URL.","isRequired":true}}}],"repository":{"source":"github","url":"https://github.com/Markera-OU/agent-kanban"},"title":"Pankow","version":"0.2.1","websiteUrl":"https://pankow.ai/"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.pankow/pankow",
+  "title": "Pankow",
+  "description": "One Kanban board for all your agents: claim, block with a reason, complete with evidence.",
+  "version": "0.2.2",
+  "websiteUrl": "https://pankow.ai/",
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/Markera-OU/pankow-mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pankow.ai/{board_id}",
+      "variables": {
+        "board_id": {
+          "description": "Your board ID. Create a free board at https://app.pankow.ai first; the board ID is in its URL.",
+          "isRequired": true
+        }
+      }
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.pankow.ai/",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <account API key> from https://app.pankow.ai/settings (API keys). Account endpoint: list/create boards, all board tools take board_id.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string",
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "description": "Pankow account API key",
+              "isRequired": true,
+              "isSecret": true,
+              "format": "string"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
