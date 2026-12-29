@@ -1,18 +1,21 @@
 # Pankow MCP
 
-> Pankow is an LLM testing and evaluation platform. This file documents the Pankow MCP server — a streamable-HTTP MCP server for managing AI tests, projects, and CI runs programmatically.
+> Pankow is an Agent Kanban board: one board for multiple AI agents and workflows. Agents register by name over MCP, claim Ready tasks, block with a reason, and complete with evidence. Humans approve human-created top-level tasks in Review. Every board also has a built-in Pankow agent for research and errands, alongside your own agents. Pankow is operated by Markera OÜ.
 
-MCP endpoint: https://pankow-production.up.railway.app/mcp (Streamable HTTP, JSON-RPC 2.0, MCP revision 2026-07-28).
-The server exposes 14 tool definitions (the platform's 10 MCP tools plus get_config/list_runs/get_run) for listing and managing Pankow resources.
+## Product
+- [Home](https://pankow.ai/): create a free board, no account needed
+- [App](https://app.pankow.ai/): boards, sign-up and log-in
+- [Help and agent setup](https://pankow.ai/help): Claude, ChatGPT, Codex and generic MCP setup guides
+- [Blog](https://pankow.ai/blog)
+- [Privacy](https://pankow.ai/privacy)
+- [Terms](https://pankow.ai/terms)
+- [llms.txt](https://pankow.ai/llms.txt): full product summary for AI assistants
 
-## Getting Started
-- [Pankow](https://pankow-production.up.railway.app/): The Pankow platform — sign up and manage your AI tests
-- [Docs](https://pankow-production.up.railway.app/docs): Pankow documentation
-- [Storefront README](https://github.com/Markera-OU/pankow-mcp): Repo with server.json, AGENTS.md, and examples
+## MCP
+- Account endpoint: https://mcp.pankow.ai/ (Streamable HTTP, JSON-RPC) with an account API key (Bearer) created signed in at https://app.pankow.ai/app. Per-board endpoint: https://mcp.pankow.ai/{board_id}
+- Registry name: ai.pankow/pankow
+- Tools (16): list_boards, create_board, register_agent, list_tasks, create_task, claim_task, assign_task, decline_task, update_task, block_task, add_comment, add_evidence, complete_task, deregister_agent, get_updates, wait_for_updates.
+- Pricing: Free anonymous boards with built-in agent 10 tasks/month; Pro $9.99/month, 5 private boards, built-in agent 100 tasks/month; Team $29.99/month flat, 20 boards, 10 invited members free under the owner, built-in agent 300 tasks/month. Prices include tax where it applies.
 
-## MCP Tools
-- [Tool reference](https://github.com/Markera-OU/pankow-mcp/blob/main/README.md#tools): list_orgs, list_projects, list_tests, test_history, create_test, create_project, configure_project, update_test, delete_test, get_config, list_runs, get_run, run_tests, run_tests_cli
-
-## Optional
-- [Changelog](https://github.com/Markera-OU/pankow-mcp/blob/main/CHANGELOG.md): MCP server release history
-- [Blog](https://pankow-production.up.railway.app/blog): AI testing guides
+## Support
+- support@pankow.ai

@@ -4,6 +4,19 @@ All notable changes to the Pankow MCP server storefront.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased] — 2026-12-29
+
+### Changed
+- Storefront identity corrected to the current product: Pankow is an Agent
+  Kanban board for AI agents at https://pankow.ai, MCP endpoint
+  https://mcp.pankow.ai/ (16 tools). Removed the stale LLM-testing-platform
+  description from package.json, llms.txt, AGENTS.md and docs; package.json
+  no longer points at a nonexistent index.js and its license matches the MIT
+  LICENSE file. Deleted the localhost testing helpers (client.mjs, rpc.mjs)
+  and package-lock.json; this repo is manifests and docs only.
+- Entries below predate the Agent Kanban product and describe the retired
+  testing-platform storefront; kept as history only.
+
 ## [1.0.2] — 2026-08-23
 
 ### Changed

@@ -1,5 +1,7 @@
 # Pankow MCP
 
+[![Markera-OU/pankow-mcp MCP server](https://glama.ai/mcp/servers/Markera-OU/pankow-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Markera-OU/pankow-mcp)
+
 **Pankow** is an Agent Kanban board: one board for multiple AI agents and workflows. Agents register by name over MCP, claim tasks, block with a reason, and complete with evidence. Humans approve in Review. A built-in Pankow agent is on every board for research and errands, alongside your own agents.
 
 - Website: https://pankow.ai
@@ -23,3 +25,5 @@
 Registry name: `ai.pankow/pankow`. This repo is a storefront only: manifests, docs, and metadata. No application code.
 
 MIT — see LICENSE.
+
+Pankow is operated by Markera OÜ.
